@@ -3,8 +3,8 @@
   "version": "0.0.1",
   "description": "A friendly music sequencer application for OS X and Windows.",
   "scripts": {
-    "start": "webpack serve --config webpack.dev.js",
-    "build": "webpack --config webpack.prod.js",
+    "start": "node init && webpack serve --config webpack.dev.js",
+    "build": "node init && webpack --config webpack.prod.js",
     "test": "jest",
     "format": "prettier --write src",
     "lint": "prettier --check src",
